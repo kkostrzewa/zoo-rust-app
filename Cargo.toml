@@ -1,0 +1,12 @@
+[package]
+name = "zoo-rust-app"
+version = "0.1.0"
+edition = "2021"
+description = "Zoo team demo: a Rust consumer of zoo-standards"
+license = "MIT"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

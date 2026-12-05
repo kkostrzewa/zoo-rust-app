@@ -1,0 +1,6 @@
+# zoo-standards consumer config (owned by this repo)
+# stacks: which stack-specific standards apply
+# exclude: managed files this repo opts out of entirely
+stacks:
+- rust
+exclude: []

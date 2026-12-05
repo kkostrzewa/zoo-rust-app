@@ -1,0 +1,2 @@
+# Repo-owned override, merged over zoo-standards clippy.toml (local wins).
+too-many-arguments-threshold = 8
