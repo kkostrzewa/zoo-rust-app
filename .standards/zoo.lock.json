@@ -1,7 +1,7 @@
 {
   "files": {
     ".editorconfig": {
-      "sha256": "04d7e477dc9c1e43b8c237ad710b5d004ccc17300a770e438258dbd286739808",
+      "sha256": "0c5e8fa600fe5c1330ce30386192fd37202b8dc264eecd98d76804fbf0355b7a",
       "strategy": "concat"
     },
     ".github/instructions/zoo-base.instructions.md": {
@@ -15,15 +15,15 @@
     "clippy.toml": {
       "local": ".standards/local/clippy.toml",
       "local_sha256": "35775a5f92c99aada2f0d6a87c593766e0dcf6acb0d47bf27d32918ce8233d57",
-      "sha256": "47337ad70311d6d86a88a966db6bb2b29362200aae527d67af9cc90bf6641dc6",
+      "sha256": "15f54a2d722026049cb39d6336d6eb4274c35a92c31c9a479e850d14bbc21064",
       "strategy": "toml-merge"
     },
     "rustfmt.toml": {
       "local": ".standards/local/rustfmt.toml",
       "local_sha256": "1497315bc399de14c8e502d352f77b27040b4bae9246c91bca93ef6b2e9803e1",
-      "sha256": "75993087af75199941c81368ff12c81cd4e57e6929fdc4ab47a70c8159f1b122",
+      "sha256": "5f583e9b2d76479896ab429c1b0c026161fc273208fbbc47edf3abebbb82e177",
       "strategy": "toml-merge"
     }
   },
-  "standards_version": "1.0.0"
+  "standards_version": "1.0.1"
 }
